@@ -180,4 +180,4 @@ https://power.larc.nasa.gov/
 NASA POWER provides global meteorological and solar data suitable for **agriculture, hydrology, and environmental studies**.
 
 ---
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18989071.svg)](https://doi.org/10.5281/zenodo.18989071)
